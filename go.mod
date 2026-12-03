@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/mitto instead.
 module github.com/xmidt-org/mitto
 
 go 1.24.0
